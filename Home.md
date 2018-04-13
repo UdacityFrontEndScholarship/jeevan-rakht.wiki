@@ -1,7 +1,7 @@
 Welcome to the jeevan-rakht wiki!
 
-https://ibb.co/kQR6z7
-https://ibb.co/eeox6n
+[img4](https://ibb.co/eeox6n)
+[img3](https://ibb.co/eeox6n)
 
-https://ibb.co/d6dfRn
-https://ibb.co/geBdCS
+[img2](https://ibb.co/geBdCS)
+[img1](https://ibb.co/geBdCS)
